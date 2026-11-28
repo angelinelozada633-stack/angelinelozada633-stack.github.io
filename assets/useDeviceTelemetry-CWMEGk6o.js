@@ -1,0 +1,1 @@
+import{r}from"./react-D3DMoXy6.js";import{u as a}from"./useLibraryRecords-C9myOX5E.js";function c(){const s=a("telemetry"),[t,n]=r.useState(Date.now());return r.useEffect(()=>{const e=setInterval(()=>n(Date.now()),5e3);return()=>clearInterval(e)},[]),{...s,now:t,isOnline:e=>e.lastSeen>0&&t-e.lastSeen<45e3}}export{c as u};
